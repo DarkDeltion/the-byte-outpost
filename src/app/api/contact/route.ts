@@ -50,6 +50,8 @@ ${message}
       `.trim(),
     })
 
+    await new Promise((resolve) => setTimeout(resolve, 500))
+
     await transporter.sendMail({
       from: smtpFrom,
       to: email,
