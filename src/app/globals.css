@@ -4,3 +4,24 @@ body {
   color: white;
   background-color: #141417;
 }
+
+.contact-input {
+  width: 100%;
+  height: 20px;
+  border: 1px solid #858585;
+  border-radius: 0;
+  background: #121218;
+  padding: 0 6px;
+  color: white;
+  font-size: 7px;
+  font-weight: 400;
+  outline: none;
+}
+
+.contact-input::placeholder {
+  color: #777782;
+}
+
+.contact-input:focus {
+  border-color: #5e6ad2;
+}
