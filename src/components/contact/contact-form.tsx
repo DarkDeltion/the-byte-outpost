@@ -1,6 +1,6 @@
 export default function ContactForm() {
   return (
-    <form action="#" method="post" className="flex flex-col gap-5">
+    <form action="/api/contact" method="post" className="flex flex-col gap-5">
       <Field label="Naam" htmlFor="name">
         <input id="name" name="name" type="text" placeholder="Uw volledige naam" required className="contact-input" />
       </Field>
