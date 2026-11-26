@@ -1,5 +1,5 @@
 import Navbar from '../../components/navbar'
-import ContactFooter from '../../components/contact/contact-footer'
+import Footer from '../../components/footer'
 import ContactForm from '../../components/contact/contact-form'
 
 const faqs = [
@@ -23,53 +23,53 @@ const faqs = [
 
 export default function Contact() {
   return (
-    <div id="main" className="min-h-screen bg-[#1c1c1c] text-white">
-      <div className="mx-auto w-[calc(100%-2rem)] max-w-[1180px] overflow-hidden bg-[#111116]">
-        <Navbar activePage="contact" brandName="TechWinkel" logoSrc={null} compact />
+    <div id="main" className="min-h-screen bg-[#121218] text-white">
+      <Navbar activePage="contact" />
 
-        <main>
-          <section className="px-2 pb-3 pt-3 sm:px-5 sm:pb-4 sm:pt-4">
-            <h1 className="text-[14px] font-extrabold sm:text-[16px]">Neem Contact Op</h1>
-          </section>
+      <main className="w-full">
+        <section id="Content-Header" className="mx-auto w-full max-w-360 px-4 pt-6 sm:px-6 sm:pt-8 md:px-8 md:pt-10 lg:px-10">
+          <h1 className="text-[28px] font-extrabold sm:text-[30px] md:text-[32px] lg:text-[32px]">Neem Contact Op</h1>
+        </section>
 
-          <section className="border-2 border-[#009dff] p-[8px] sm:p-[18px]">
-            <div className="grid gap-2 sm:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] sm:gap-[18px]">
-              <div className="border border-dotted border-[#008bd9] p-2 sm:p-[15px]">
-                <h2 className="mb-2 text-[10px] font-extrabold">Contactformulier</h2>
-                <ContactForm />
-              </div>
+        <section
+          id="Content-Contact"
+          className="mx-auto grid w-full max-w-360 grid-cols-1 items-start gap-6 px-4 py-6 sm:gap-8 sm:px-6 sm:py-8 md:px-8 md:py-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-10 lg:px-10"
+        >
+          <div className="bg-[#1e1e28] p-5 sm:p-6">
+            <h2 className="mb-5 text-[20px] font-extrabold lg:text-[22px]">Contactformulier</h2>
+            <ContactForm />
+          </div>
 
-              <div className="border border-dotted border-[#008bd9] bg-[#1e1e28] p-2 sm:min-h-[291px] sm:p-[15px]">
-                <h2 className="mb-2 text-[10px] font-extrabold">Bedrijfsgegevens</h2>
+          <div className="bg-[#1e1e28] p-5 sm:p-6">
+            <h2 className="mb-5 text-[20px] font-extrabold lg:text-[22px]">Bedrijfsgegevens</h2>
 
-                <div className="space-y-2 text-[7px] leading-[1.25]">
-                  <ContactDetail label="Adres">Revelingseweg 4, 8191 KR Wapenveld</ContactDetail>
-                  <ContactDetail label="E-mail">info@byteoutpost.nl</ContactDetail>
-                  <ContactDetail label="Telefoon">012-345678</ContactDetail>
-                  <ContactDetail label="Openingstijden">Ma-Vr 09:00-18:00, Za 10:00-16:00, Zo gesloten</ContactDetail>
-                </div>
+            <dl className="flex flex-col gap-4 text-[14px] leading-5 text-white opacity-80">
+              <ContactDetail label="Adres">Revelingseweg 4, 8191 KR Wapenveld</ContactDetail>
+              <ContactDetail label="E-mail">info@byteoutpost.nl</ContactDetail>
+              <ContactDetail label="Telefoon">012-345678</ContactDetail>
+              <ContactDetail label="Openingstijden">Ma-Vr 09:00-18:00, Za 10:00-16:00, Zo gesloten</ContactDetail>
+            </dl>
 
-                <h3 className="mt-4 text-[7px] font-bold">Locatie kaart</h3>
-                <div aria-label="Kaartlocatie" className="mt-1 h-[66px] bg-[#121218] sm:h-[115px]" />
-              </div>
-            </div>
-          </section>
+            <h3 className="mt-8 mb-3 text-[16px] font-bold">Locatie kaart</h3>
+            <div aria-label="Kaartlocatie" className="h-48 bg-[#121218] sm:h-56" />
+          </div>
+        </section>
 
-          <section className="px-2 pb-4 pt-4 sm:px-5 sm:pb-5 sm:pt-4">
-            <h2 className="mb-2 text-[12px] font-extrabold sm:text-[12px]">Veelgestelde Vragen</h2>
-            <div className="grid gap-1.5">
-              {faqs.map((faq) => (
-                <article key={faq.question} className="bg-[#1e1e28] px-2 py-2 text-[7px] leading-[1.35]">
-                  <h3 className="font-bold">Q: {faq.question}</h3>
-                  <p className="opacity-70">A: {faq.answer}</p>
-                </article>
-              ))}
-            </div>
-          </section>
-        </main>
+        <section id="Content-FAQ" className="mx-auto flex w-full max-w-360 flex-col gap-4 px-4 pb-6 sm:gap-5 sm:px-6 sm:pb-8 md:px-8 md:pb-10 lg:px-10">
+          <h2 className="text-[20px] font-extrabold lg:text-[22px]">Veelgestelde Vragen</h2>
 
-        <ContactFooter />
-      </div>
+          <div className="grid gap-3">
+            {faqs.map((faq) => (
+              <article key={faq.question} className="bg-[#1e1e28] p-4">
+                <h3 className="text-[16px] font-bold">Q: {faq.question}</h3>
+                <p className="mt-1 text-[14px] opacity-70">A: {faq.answer}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+      </main>
+
+      <Footer email="info@byteoutpost.nl" copyrightName="the byte outpost" />
     </div>
   )
 }
@@ -77,7 +77,7 @@ export default function Contact() {
 function ContactDetail({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div>
-      <dt>{label}</dt>
+      <dt className="font-bold text-white opacity-100">{label}</dt>
       <dd>{children}</dd>
     </div>
   )

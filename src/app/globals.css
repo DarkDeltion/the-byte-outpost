@@ -7,13 +7,13 @@ body {
 
 .contact-input {
   width: 100%;
-  height: 20px;
-  border: 1px solid #858585;
+  min-height: 44px;
+  border: 1px solid #3c3c49;
   border-radius: 0;
   background: #121218;
-  padding: 0 6px;
+  padding: 8px 12px;
   color: white;
-  font-size: 7px;
+  font-size: 14px;
   font-weight: 400;
   outline: none;
 }
