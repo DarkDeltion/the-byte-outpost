@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 const siteName = "The Byte Outpost";
 const siteTitle = `${siteName} | Telefoons, tablets, laptops en computers`;
 const siteDescription =
-  "Ontdek telefoons, tablets, laptops en computers bij The Byte Outpost. Elektronica voor jouw dagelijkse gebruik, werk en gaming, overzichtelijk op één plek.";
+  "Ontdek telefoons, tablets, laptops en computers bij The Byte Outpost. Betrouwbare elektronica voor een eerlijke prijs.";
 
 export const metadata: Metadata = {
   title: {

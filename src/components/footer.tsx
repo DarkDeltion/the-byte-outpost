@@ -80,7 +80,7 @@ export default function Footer({
           "
         >
           <a
-            href="#"
+            href="/privacybeleid"
             className="
             text-[14px] text-[#a1a5ff] transition hover:text-white
             sm:text-[14px]
@@ -92,7 +92,7 @@ export default function Footer({
           </a>
 
           <a
-            href="#"
+            href="/voorwaarden"
             className="
             text-[14px] text-[#a1a5ff] transition hover:text-white
             sm:text-[14px]
