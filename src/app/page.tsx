@@ -44,7 +44,7 @@ export default function Home() {
               lg:text-[48px] lg:leading-14.5
               "
             >
-              Welkom bij the byte outpost
+              Bekijk onze elektronica
             </h1>
 
             <p
@@ -90,6 +90,33 @@ export default function Home() {
               sizes="(max-width: 767px) 100vw, 600px"
               className="object-cover"
             />
+          </div>
+        </section>
+
+        <section
+          id="Content-Intro"
+          className="
+          mx-auto flex w-full max-w-360 flex-col gap-4 px-4 py-6
+          sm:gap-5 sm:px-6 sm:py-8
+          md:px-8 md:py-10
+          lg:px-10
+          "
+        >
+          <h2 className="text-[24px] font-extrabold">Elektronica voor elke dag</h2>
+          <div className="flex max-w-240 flex-col gap-4 text-[16px] leading-6 text-white opacity-70">
+            <p>
+              Bij The Byte Outpost vind je betrouwbare elektronica voor thuis,
+              studie, werk en gaming. We selecteren telefoons, tablets, laptops
+              en computers op gebruiksgemak, prestaties en een eerlijke prijs.
+              Zo kies je snel een product dat past bij jouw dagelijkse behoeften.
+            </p>
+            <p>
+              Zoek je een snelle laptop voor je werk, een tablet voor onderweg
+              of een krachtige computer voor gaming? Bekijk onze categorieën en
+              uitgelichte producten en ontdek wat bij jou past. We leveren
+              rechtstreeks uit eigen voorraad en helpen je graag verder bij
+              vragen.
+            </p>
           </div>
         </section>
 

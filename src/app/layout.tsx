@@ -13,11 +13,13 @@ const geistMono = Geist_Mono({
 });
 
 const siteName = "The Byte Outpost";
-const siteTitle = `${siteName} | Telefoons, tablets, laptops en computers`;
+const siteTitle = `Bekijk elektronica | ${siteName}`;
 const siteDescription =
   "Ontdek telefoons, tablets, laptops en computers bij The Byte Outpost. Betrouwbare elektronica voor een eerlijke prijs.";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: siteTitle,
     template: `%s | ${siteName}`,
@@ -25,12 +27,23 @@ export const metadata: Metadata = {
   description: siteDescription,
   applicationName: siteName,
   category: "shopping",
+  icons: {
+    icon: "/favicon.ico",
+  },
   openGraph: {
     type: "website",
     locale: "nl_NL",
     siteName,
     title: siteTitle,
     description: siteDescription,
+    images: [
+      {
+        url: "/images/home/electronics.webp",
+        width: 1200,
+        height: 680,
+        alt: "Laptop op een bureau",
+      },
+    ],
   },
 };
 
