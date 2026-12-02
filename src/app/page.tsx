@@ -84,6 +84,7 @@ export default function Home() {
             <Image
               src="/images/home/electronics.webp"
               alt="Laptop op een bureau"
+              title="Laptop op een bureau"
               fill
               priority
               sizes="(max-width: 767px) 100vw, 600px"

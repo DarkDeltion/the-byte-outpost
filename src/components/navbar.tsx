@@ -27,6 +27,7 @@ export default function Navbar({
             <Image
               src={logoSrc}
               alt="The Byte Outpost logo"
+              title="The Byte Outpost logo"
               width={24}
               height={24}
               className="mr-2 h-5 w-5 shrink-0 object-contain sm:h-5 sm:w-5 md:h-6 md:w-6 lg:h-6 lg:w-6"
@@ -35,9 +36,9 @@ export default function Navbar({
             <span aria-hidden="true" className="mr-2 h-6 w-6 shrink-0 bg-[#5e6ad2]" />
           )}
 
-          <h2 className="whitespace-nowrap text-[18px] font-extrabold text-white sm:text-[18px] md:text-[20px] lg:text-[20px]">
+          <span className="whitespace-nowrap text-[18px] font-extrabold text-white sm:text-[18px] md:text-[20px] lg:text-[20px]">
             {brandName}
-          </h2>
+          </span>
         </Link>
 
         <div id="navbar-links" className="hidden items-center gap-8 sm:hidden md:hidden lg:flex">
@@ -48,7 +49,7 @@ export default function Navbar({
         </div>
 
         <Link href="." id="navbar-cart" className="hidden items-center gap-2 sm:hidden md:hidden lg:flex">
-          <Image src={cartIcon} alt="Winkelwagen" width={18} height={18} />
+          <Image src={cartIcon} alt="Winkelwagen" title="Winkelwagen" width={18} height={18} />
           <span className="whitespace-nowrap text-[15px] font-medium text-white sm:text-[15px] md:text-[15px] lg:text-[15px]">
             Winkelwagen (0)
           </span>
@@ -74,7 +75,7 @@ export default function Navbar({
             <MobileNavLink href="/contact" label="Contact" active={activePage === 'contact'} onClick={() => setMenuOpen(false)} />
 
             <Link href="/winkelwagen" onClick={() => setMenuOpen(false)} className="flex items-center gap-2 py-3 text-[15px] font-medium text-white sm:py-3 md:py-4">
-              <Image src={cartIcon} alt="Winkelwagen" width={18} height={18} />
+              <Image src={cartIcon} alt="Winkelwagen" title="Winkelwagen" width={18} height={18} />
               <span>Winkelwagen (0)</span>
             </Link>
           </div>

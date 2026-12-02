@@ -34,6 +34,7 @@ export default function UitgelichtItem({
         <Image
           src={product_image}
           alt={products_name}
+          title={products_name}
           fill
           sizes="(max-width: 767px) 100vw, 25vw"
           className="bg-white object-contain p-4"

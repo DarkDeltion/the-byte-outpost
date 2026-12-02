@@ -32,6 +32,7 @@ export default function CategoryItem({
         <Image
           src={products_image}
           alt={products_name}
+          title={products_name}
           fill
           loading="eager"
           sizes="(max-width: 767px) 50vw, 25vw"
