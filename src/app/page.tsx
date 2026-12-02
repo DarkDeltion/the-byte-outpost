@@ -93,61 +93,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section
-          id="Content-Intro"
-          className="
-          mx-auto flex w-full max-w-360 flex-col gap-4 px-4 py-6
-          sm:gap-5 sm:px-6 sm:py-8
-          md:px-8 md:py-10
-          lg:px-10
-          "
-        >
-          <h2 className="text-[24px] font-extrabold">Elektronica voor elke dag</h2>
-          <div className="flex max-w-240 flex-col gap-4 text-[16px] leading-6 text-white opacity-70">
-            <p>
-              Bij The Byte Outpost vind je betrouwbare elektronica voor thuis,
-              studie, werk en gaming. We selecteren telefoons, tablets, laptops
-              en computers op gebruiksgemak, prestaties en een eerlijke prijs.
-              Zo kies je snel een product dat past bij jouw dagelijkse behoeften.
-            </p>
-            <p>
-              Zoek je een snelle laptop voor je werk, een tablet voor onderweg
-              of een krachtige computer voor gaming? Bekijk onze categorieën en
-              uitgelichte producten en ontdek wat bij jou past. We leveren
-              rechtstreeks uit eigen voorraad en helpen je graag verder bij
-              vragen.
-            </p>
-          </div>
-        </section>
-
-        <section
-          id="Content-Service"
-          className="
-          mx-auto flex w-full max-w-360 flex-col gap-4 px-4 py-6
-          sm:gap-5 sm:px-6 sm:py-8
-          md:px-8 md:py-10
-          lg:px-10
-          "
-        >
-          <h2 className="text-[24px] font-extrabold">Een betrouwbare keuze</h2>
-          <div className="flex max-w-240 flex-col gap-4 text-[16px] leading-6 text-white opacity-70">
-            <p>
-              Een goed elektronisch apparaat moet betrouwbaar werken en lang
-              meegaan. Daarom letten we op duidelijke productspecificaties,
-              praktische functies en een goede balans tussen prijs en kwaliteit.
-              Onze productinformatie helpt je om verschillende modellen snel met
-              elkaar te vergelijken voordat je een keuze maakt.
-            </p>
-            <p>
-              Van een smartphone voor communicatie en entertainment tot een
-              laptop voor studie of werk: je vindt de belangrijkste informatie
-              overzichtelijk bij elkaar. Heb je hulp nodig bij het kiezen van
-              een product? Neem dan contact met ons op. Ons team denkt graag mee
-              over een oplossing die past bij jouw gebruik en budget.
-            </p>
-          </div>
-        </section>
-
         {/* Categories */}
         <section
           id="Content-Categories"
@@ -261,6 +206,61 @@ export default function Home() {
               product_price="€2.499"
               product_image="/images/products/gaming-pc-elite.webp"
             />
+          </div>
+        </section>
+
+        <section
+          id="Content-Intro"
+          className="
+          mx-auto flex w-full max-w-360 flex-col gap-4 px-4 py-6
+          sm:gap-5 sm:px-6 sm:py-8
+          md:px-8 md:py-10
+          lg:px-10
+          "
+        >
+          <h2 className="text-[24px] font-extrabold">Elektronica voor elke dag</h2>
+          <div className="flex max-w-240 flex-col gap-4 text-[16px] leading-6 text-white opacity-70">
+            <p>
+              Bij The Byte Outpost vind je betrouwbare elektronica voor thuis,
+              studie, werk en gaming. We selecteren telefoons, tablets, laptops
+              en computers op gebruiksgemak, prestaties en een eerlijke prijs.
+              Zo kies je snel een product dat past bij jouw dagelijkse behoeften.
+            </p>
+            <p>
+              Zoek je een snelle laptop voor je werk, een tablet voor onderweg
+              of een krachtige computer voor gaming? Bekijk onze categorieën en
+              uitgelichte producten en ontdek wat bij jou past. We leveren
+              rechtstreeks uit eigen voorraad en helpen je graag verder bij
+              vragen.
+            </p>
+          </div>
+        </section>
+
+        <section
+          id="Content-Service"
+          className="
+          mx-auto flex w-full max-w-360 flex-col gap-4 px-4 py-6
+          sm:gap-5 sm:px-6 sm:py-8
+          md:px-8 md:py-10
+          lg:px-10
+          "
+        >
+          <h2 className="text-[24px] font-extrabold">Een betrouwbare keuze</h2>
+          <div className="flex max-w-240 flex-col gap-4 text-[16px] leading-6 text-white opacity-70">
+            <p>
+              Een goed elektronisch apparaat moet betrouwbaar werken en lang
+              meegaan. Daarom letten we op duidelijke productspecificaties,
+              praktische functies en een goede balans tussen prijs en kwaliteit.
+              Onze productinformatie helpt je om verschillende modellen snel met
+              elkaar te vergelijken voordat je een keuze maakt.
+            </p>
+            <p>
+              Van een smartphone voor communicatie en entertainment tot een
+              laptop voor studie of werk: je vindt de belangrijkste informatie
+              overzichtelijk bij elkaar. Heb je hulp nodig bij het kiezen van
+              een product? Neem dan contact met ons op. Ons team denkt graag mee
+              over een oplossing die past bij jouw gebruik en budget.
+            </p>
           </div>
         </section>
       </main>
