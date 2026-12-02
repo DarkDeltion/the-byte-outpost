@@ -47,7 +47,7 @@ export default function Navbar({
           <NavLink href="/contact" label="Contact" active={activePage === 'contact'} />
         </div>
 
-        <Link href="/winkelwagen" id="navbar-cart" className="hidden items-center gap-2 sm:hidden md:hidden lg:flex">
+        <Link href="." id="navbar-cart" className="hidden items-center gap-2 sm:hidden md:hidden lg:flex">
           <Image src={cartIcon} alt="Winkelwagen" width={18} height={18} />
           <span className="whitespace-nowrap text-[15px] font-medium text-white sm:text-[15px] md:text-[15px] lg:text-[15px]">
             Winkelwagen (0)
