@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import Navbar from '../../components/navbar'
 import Footer from '../../components/footer'
 import ProductCatalog from '../../components/producten/product-catalog'
@@ -53,6 +54,36 @@ export default function Producten() {
           "
         >
           <ProductCatalog products={products} />
+        </section>
+
+        <section className="mx-auto flex w-full max-w-360 flex-col gap-4 px-4 pb-8 sm:px-6 md:px-8 lg:px-10">
+          <div className="max-w-240 space-y-3 text-[15px] leading-6 text-white/70">
+            <h2 className="text-[20px] font-bold text-white">
+              Elektronica voor jouw situatie
+            </h2>
+            <p>
+              Zoek je een apparaat voor thuis, studie, werk of gaming? In onze
+              catalogus vind je telefoons, tablets, laptops en computers van
+              verschillende merken en in uiteenlopende prijsklassen. Bekijk per
+              product de prijs en de beschikbare specificaties om te bepalen
+              welk model past bij wat je nodig hebt.
+            </p>
+            <h2 className="text-[20px] font-bold text-white">
+              Producten zoeken en vergelijken
+            </h2>
+            <p>
+              Verfijn het aanbod op categorie, merk en prijs, of sorteer de
+              producten op naam en prijs. Let bij het vergelijken op eigenschappen
+              zoals opslagruimte, werkgeheugen, processor en schermformaat wanneer
+              deze bij een product vermeld staan. Bedenk waarvoor je het apparaat
+              vooral gebruikt en controleer de productgegevens voordat je kiest.
+              Heb je een vraag? Bekijk dan onze{' '}
+              <Link className="text-[#a1a5ff] underline hover:text-white" href="/contact">
+                contactpagina
+              </Link>
+              .
+            </p>
+          </div>
         </section>
       </main>
       <Footer />

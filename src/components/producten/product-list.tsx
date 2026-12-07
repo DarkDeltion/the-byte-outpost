@@ -109,13 +109,15 @@ export default function ProductList({ products, onOpenFilters, filtersOpen, acti
         lg:grid-cols-4 lg:gap-5
         "
       >
-        {pageProducts.map((product) => (
+        {pageProducts.map((product, index) => (
           <ProductItem
             key={product.id}
             name={product.name}
             details={product.details}
             price={product.price}
             image={product.image}
+            loading={index < 8 ? 'eager' : 'lazy'}
+            fetchPriority={index === 0 ? 'high' : undefined}
           />
         ))}
       </div>

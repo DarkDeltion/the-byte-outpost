@@ -5,6 +5,8 @@ type ProductItemProps = {
   details: string
   price: number
   image: string
+  loading: 'eager' | 'lazy'
+  fetchPriority?: 'high' | 'low' | 'auto'
 }
 
 export default function ProductItem({
@@ -12,6 +14,8 @@ export default function ProductItem({
   details,
   price,
   image,
+  loading,
+  fetchPriority,
 }: ProductItemProps) {
   return (
     <article
@@ -33,7 +37,10 @@ export default function ProductItem({
         <Image
           src={image}
           alt={name}
+          title={name}
           fill
+          loading={loading}
+          fetchPriority={fetchPriority}
           sizes="(max-width: 639px) 100vw, (max-width: 767px) 50vw, (max-width: 1023px) 35vw, (max-width: 1439px) 20vw, 240px"
           className="bg-white object-contain p-3"
         />
