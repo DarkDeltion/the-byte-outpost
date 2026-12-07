@@ -4,8 +4,16 @@ import Navbar from '../../components/navbar'
 import Footer from '../../components/footer'
 import ValueItem from '../../components/over-ons/value-item'
 import TeamItem from '../../components/over-ons/team-item'
+import { getPageMetadata } from '@/lib/seo'
 
 const inter = Inter({ subsets: ['latin'] })
+
+export const metadata = getPageMetadata({
+  title: 'Over ons',
+  description:
+    'Maak kennis met The Byte Outpost. Wij maken betrouwbare en functionele elektronica toegankelijk voor een eerlijke prijs.',
+  path: '/over-ons',
+})
 
 export default function OverOns() {
   return (

@@ -2,6 +2,14 @@ import Navbar from '../../components/navbar'
 import Footer from '../../components/footer'
 import ProductCatalog from '../../components/producten/product-catalog'
 import products from '../../data/products.json'
+import { getPageMetadata } from '@/lib/seo'
+
+export const metadata = getPageMetadata({
+  title: 'Elektronica kopen',
+  description:
+    'Bekijk telefoons, tablets, laptops en computers. Vergelijk modellen en kies betrouwbare elektronica voor een eerlijke prijs.',
+  path: '/producten',
+})
 
 export default function Producten() {
   return (

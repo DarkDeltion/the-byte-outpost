@@ -1,6 +1,14 @@
 import Navbar from '../../components/navbar'
 import Footer from '../../components/footer'
 import ContactForm from '../../components/contact/contact-form'
+import { getPageMetadata } from '@/lib/seo'
+
+export const metadata = getPageMetadata({
+  title: 'Contact',
+  description:
+    'Neem contact op met The Byte Outpost voor vragen over elektronica, bestellingen, levering en retourneren.',
+  path: '/contact',
+})
 
 const faqs = [
   {

@@ -1,10 +1,18 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { getPageMetadata } from '@/lib/seo'
 
 import Navbar from '../components/navbar'
 import Footer from '../components/footer'
 import CategoryItem from '../components/homepage/catergorie-item'
 import UitgelichtItem from '../components/homepage/Uitgelicht-item'
+
+export const metadata = getPageMetadata({
+  title: 'Bekijk elektronica',
+  description:
+    'Ontdek telefoons, tablets, laptops en computers bij The Byte Outpost. Betrouwbare elektronica voor thuis, werk en gaming.',
+  path: '/',
+})
 
 export default function Home() {
   return (
