@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 
 export const siteName = "The Byte Outpost";
+const defaultSiteUrl =
+  process.env.NODE_ENV === "development"
+    ? "http://localhost:3000"
+    : "https://byteoutpost.nl";
 export const siteUrl = new URL(
-  process.env.NEXT_PUBLIC_SITE_URL || "https://byteoutpost.nl",
+  process.env.NEXT_PUBLIC_SITE_URL || defaultSiteUrl,
 ).origin;
 export const siteDescription =
   "Ontdek telefoons, tablets, laptops en computers bij The Byte Outpost. Betrouwbare elektronica voor een eerlijke prijs.";
