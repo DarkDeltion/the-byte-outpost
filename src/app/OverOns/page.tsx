@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 
 import Navbar from '../../components/navbar'
@@ -8,7 +9,7 @@ import { getPageMetadata } from '@/lib/seo'
 
 const inter = Inter({ subsets: ['latin'] })
 
-export const metadata = getPageMetadata({
+export const metadata: Metadata = getPageMetadata({
   title: 'Over ons',
   description:
     'Maak kennis met The Byte Outpost. Wij maken betrouwbare en functionele elektronica toegankelijk voor een eerlijke prijs.',

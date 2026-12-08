@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import Navbar from '../../components/navbar'
 import Footer from '../../components/footer'
@@ -5,10 +6,10 @@ import ProductCatalog from '../../components/producten/product-catalog'
 import products from '../../data/products.json'
 import { getPageMetadata } from '@/lib/seo'
 
-export const metadata = getPageMetadata({
-  title: 'Elektronica kopen',
+export const metadata: Metadata = getPageMetadata({
+  title: 'Elektronica kopen | Producten voor je winkelwagen',
   description:
-    'Bekijk telefoons, tablets, laptops en computers. Vergelijk modellen en kies betrouwbare elektronica voor een eerlijke prijs.',
+    'Bekijk telefoons, tablets, laptops en computers. Vergelijk prijs en eigenschappen en kies elektronica voor je winkelwagen.',
   path: '/producten',
 })
 
@@ -40,7 +41,7 @@ export default function Producten() {
             lg:text-[32px]
             "
           >
-            Onze Producten
+            Producten voor je winkelwagen
           </h1>
         </section>
 
@@ -69,6 +70,20 @@ export default function Producten() {
               welk model past bij wat je nodig hebt.
             </p>
             <h2 className="text-[20px] font-bold text-white">
+              Kies elektronica die bij je gebruik past
+            </h2>
+            <p>
+              Bepaal eerst waarvoor je het apparaat het vaakst gebruikt. Een
+              telefoon neem je overal mee naartoe; bij een tablet spelen
+              schermformaat en opslagruimte vaak een rol. Voor studie of werk is
+              het handig om te letten op werkgeheugen, processor en de
+              hoeveelheid opslag. Zoek je een computer voor gaming of zwaardere
+              programma&apos;s, vergelijk dan de vermelde specificaties en kijk
+              of die aansluiten op de software die je gebruikt. De productkaarten
+              tonen per model de beschikbare productinformatie, zodat je
+              verschillende opties kunt afwegen voordat je een keuze maakt.
+            </p>
+            <h2 className="text-[20px] font-bold text-white">
               Producten zoeken en vergelijken
             </h2>
             <p>
@@ -82,6 +97,33 @@ export default function Producten() {
                 contactpagina
               </Link>
               .
+            </p>
+            <h2 className="text-[20px] font-bold text-white">
+              Filter op categorie, merk en prijs
+            </h2>
+            <p>
+              Gebruik de filters om het aanbod overzichtelijker te maken. Kies
+              een categorie wanneer je al weet welk type apparaat je zoekt,
+              selecteer een merk om modellen van dat merk te bekijken, of stel
+              een prijsbereik in dat bij je budget past. Je kunt meerdere
+              categorieën of merken combineren en de filters op ieder moment
+              wissen om weer het volledige assortiment te zien. Op kleinere
+              schermen open je de filters via de filterknop; het aantal
+              geselecteerde filters wordt daar weergegeven.
+            </p>
+            <h2 className="text-[20px] font-bold text-white">
+              Vergelijk rustig voordat je kiest
+            </h2>
+            <p>
+              Sorteer de producten op naam of prijs om modellen makkelijker
+              naast elkaar te bekijken. De getoonde bedragen en kenmerken zijn
+              bedoeld om je te helpen een eerste selectie te maken. Controleer
+              daarom altijd de informatie op de productkaart en bedenk welke
+              eigenschappen voor jouw situatie belangrijk zijn. Let bijvoorbeeld
+              op opslag bij het bewaren van foto&apos;s en bestanden, op
+              werkgeheugen bij het gebruik van meerdere programma&apos;s en op
+              schermformaat wanneer je veel leest of onderweg werkt. Zo vind je
+              gerichter elektronica die je aan je winkelwagen wilt toevoegen.
             </p>
           </div>
         </section>
