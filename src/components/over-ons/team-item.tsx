@@ -16,6 +16,7 @@ export default function TeamItem({ name, role, image }: TeamItemProps) {
       <Image
         src={image}
         alt={`Portret bij ${name}`}
+        title={`Portret van ${name}`}
         width={140}
         height={140}
         className="h-35 w-35 shrink-0 object-cover"

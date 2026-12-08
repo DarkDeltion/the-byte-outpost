@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { Inter } from 'next/font/google'
 
 import Navbar from '../../components/navbar'
@@ -46,7 +47,7 @@ export default function OverOns() {
               lg:text-[32px]
               "
             >
-              <span className="lg:hidden">Over TechWinkel</span>
+              <span className="lg:hidden">Over The Byte Outpost</span>
               <span className="hidden lg:inline">Over the byte outpost</span>
             </h1>
           </div>
@@ -72,18 +73,55 @@ export default function OverOns() {
           </h2>
 
           <p className="text-[16px] opacity-80">
-            TechWinkel is opgericht in 2018 met een duidelijk doel voor ogen:
-            kwalitatieve en functionele elektronica toegankelijk maken voor
-            iedereen, zonder ingewikkelde marketing of overbodige details. Wij
-            houden van een no-nonsense aanpak. Bij ons vindt u simpelweg
-            betrouwbare producten voor een eerlijke, transparante prijs.
+            The Byte Outpost is gestart in 2018. Ons doel is simpel. We willen
+            goede elektronica bieden voor een eerlijke prijs. We leggen uit wat
+            een apparaat kan en wat het kost. Zo kun je rustig kijken en kiezen.
+            Je hoeft geen expert te zijn.
           </p>
 
           <p className="text-[16px] opacity-80">
-            Dankzij ons ruime assortiment en nauwe banden met leveranciers kunnen
-            we snel schakelen en bestellingen vaak al de volgende dag gratis
-            thuisbezorgen. Onze winkel staat voor betrouwbaarheid, functionaliteit
-            en transparantie.
+            The Byte Outpost richt zich op apparaten voor thuis, school en werk.
+            In ons aanbod staan telefoons, tablets, laptops en computers. We
+            willen dat je snel een model vindt dat past bij jouw dag. Daarom
+            staan de prijs en de bekende punten bij elk product.
+          </p>
+
+          <h2 className="text-[20px] font-extrabold lg:text-[22px]">
+            Een keuze die bij je past
+          </h2>
+          <p className="text-[16px] opacity-80">
+            Iedereen gebruikt elektronica op een andere manier. Misschien zoek
+            je een telefoon voor foto&apos;s en contact met familie. Of een
+            laptop voor lessen, werk of vrije tijd. Een tablet kan handig zijn
+            om te lezen en video&apos;s te kijken. Bedenk eerst wat je met een
+            apparaat wilt doen. Kijk daarna naar de kenmerken die daarbij
+            passen, zoals opslag, werkgeheugen en schermformaat.
+          </p>
+
+          <h2 className="text-[20px] font-extrabold lg:text-[22px]">
+            Duidelijke informatie en hulp
+          </h2>
+          <p className="text-[16px] opacity-80">
+            Op de productpagina kun je modellen en prijzen bekijken. Gebruik de
+            filters om te zoeken op merk, soort apparaat of prijs. Lees de
+            productkenmerken goed door. Zo weet je beter welke punten je met
+            elkaar wilt vergelijken. Kom je er niet uit? Onze klantenservice
+            helpt je graag. Stuur je vraag via de{' '}
+            <Link className="text-[#a1a5ff] underline hover:text-white" href="/contact">
+              contactpagina
+            </Link>
+            .
+          </p>
+
+          <h2 className="text-[20px] font-extrabold lg:text-[22px]">
+            Service na je keuze
+          </h2>
+          <p className="text-[16px] opacity-80">
+            Ook na het kiezen van een product kun je op ons rekenen. Bestellingen
+            boven €50 worden gratis verzonden. Op het assortiment geldt twee
+            jaar garantie. Heb je een vraag? Onze klantenservice streeft ernaar
+            om binnen 24 uur te antwoorden. De voorwaarden en productgegevens
+            helpen je om vooraf te weten wat je kunt verwachten.
           </p>
         </section>
 
@@ -137,6 +175,12 @@ export default function OverOns() {
           >
             Ons Team
           </h2>
+          <p className="text-[16px] opacity-80">
+            Ons team bestaat uit mensen met verschillende taken. Johan Bakker
+            is de oprichter. Lieke de Jong werkt bij de klantenservice. Mark van
+            Dijk is technisch adviseur. Samen bieden zij duidelijke informatie
+            en hulp bij vragen.
+          </p>
 
           <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-3 lg:gap-5">
             <TeamItem
