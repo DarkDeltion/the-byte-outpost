@@ -7,7 +7,7 @@ import products from '../../data/products.json'
 import { getPageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = getPageMetadata({
-  title: 'Elektronica kopen | Producten voor je winkelwagen',
+  title: 'Producten voor je winkelwagen',
   description:
     'Bekijk telefoons, tablets, laptops en computers. Vergelijk prijs en eigenschappen en kies elektronica voor je winkelwagen.',
   path: '/producten',
