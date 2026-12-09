@@ -16,7 +16,7 @@ export default function ValueItem({ title, description, image }: ValueItemProps)
     >
       <Image
         src={image}
-        alt=""
+        alt={`${title} pictogram`}
         title={title}
         width={40}
         height={40}
