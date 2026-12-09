@@ -5,7 +5,7 @@ import ContactForm from '../../components/contact/contact-form'
 import { getPageMetadata } from '@/lib/seo'
 
 export const metadata = getPageMetadata({
-  title: 'Contact',
+  title: 'Contact voor je vraag',
   description:
     'Neem contact op met The Byte Outpost voor vragen over elektronica, bestellingen, levering en retourneren.',
   path: '/contact',
@@ -31,7 +31,6 @@ const faqs = [
 ]
 
 const address = 'Revelingseweg 4, 8191 KR Wapenveld'
-const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(address)}&output=embed`
 const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`
 
 export default function Contact() {
@@ -41,7 +40,7 @@ export default function Contact() {
 
       <main className="w-full">
         <section id="Content-Header" className="mx-auto w-full max-w-360 px-4 pt-6 sm:px-6 sm:pt-8 md:px-8 md:pt-10 lg:px-10">
-          <h1 className="text-[28px] font-extrabold sm:text-[30px] md:text-[32px] lg:text-[32px]">Neem Contact Op</h1>
+          <h1 className="text-[28px] font-extrabold sm:text-[30px] md:text-[32px] lg:text-[32px]">Een vraag? Neem contact op</h1>
           <p className="mt-3 max-w-3xl text-[15px] leading-6 text-white/75">
             Heb je een vraag over een product, een bestelling of onze service?
             Stuur ons een bericht via het contactformulier of gebruik de
@@ -71,25 +70,20 @@ export default function Contact() {
               <ContactDetail label="Openingstijden">Ma-Vr 09:00-18:00, Za 10:00-16:00, Zo gesloten</ContactDetail>
             </dl>
 
-            <div className="mt-8 mb-3 flex items-center justify-between gap-4">
-              <h3 className="text-[16px] font-bold">Locatie kaart</h3>
+            <div className="mt-8 border-t border-white/10 pt-5">
+              <h3 className="text-[16px] font-bold">Route naar ons adres</h3>
+              <p className="mt-2 text-[14px] leading-5 text-white/70">
+                Open de routebeschrijving in Google Maps.
+              </p>
               <a
                 href={mapsLink}
                 target="_blank"
                 rel="noreferrer"
-                className="text-[13px] text-[#a1a5ff] transition hover:text-white"
+                className="mt-3 inline-block text-[14px] font-semibold text-[#a1a5ff] underline underline-offset-4 transition hover:text-white"
               >
-                Open in Google Maps
+                Bekijk route in Google Maps
               </a>
             </div>
-            <iframe
-              title={`Google Maps locatie van ${address}`}
-              src={mapUrl}
-              loading="lazy"
-              allowFullScreen
-              referrerPolicy="no-referrer-when-downgrade"
-              className="h-64 w-full border-0"
-            />
           </div>
         </section>
 
