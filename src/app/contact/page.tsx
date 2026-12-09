@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import Navbar from '../../components/navbar'
 import Footer from '../../components/footer'
 import ContactForm from '../../components/contact/contact-form'
@@ -41,6 +42,14 @@ export default function Contact() {
       <main className="w-full">
         <section id="Content-Header" className="mx-auto w-full max-w-360 px-4 pt-6 sm:px-6 sm:pt-8 md:px-8 md:pt-10 lg:px-10">
           <h1 className="text-[28px] font-extrabold sm:text-[30px] md:text-[32px] lg:text-[32px]">Neem Contact Op</h1>
+          <p className="mt-3 max-w-3xl text-[15px] leading-6 text-white/75">
+            Heb je een vraag over een product, een bestelling of onze service?
+            Stuur ons een bericht via het contactformulier of gebruik de
+            contactgegevens op deze pagina. Kies het onderwerp dat het beste bij
+            je vraag past en beschrijf duidelijk waarmee we je kunnen helpen.
+            We streven ernaar om binnen 24 uur te reageren. Ons team helpt je
+            graag met informatie, zodat je weet wat de volgende stap is.
+          </p>
         </section>
 
         <section
@@ -84,6 +93,23 @@ export default function Contact() {
           </div>
         </section>
 
+        <section className="mx-auto w-full max-w-360 px-4 pb-6 sm:px-6 md:px-8 lg:px-10">
+          <div className="max-w-4xl space-y-3 text-[15px] leading-6 text-white/75">
+            <h2 className="text-[20px] font-extrabold text-white">
+              Zo werkt contact opnemen
+            </h2>
+            <p>
+              Vul je naam en e-mailadres in, kies een onderwerp en schrijf je
+              vraag in het berichtveld. Een telefoonnummer is niet verplicht.
+              Controleer je e-mailadres voordat je het formulier verstuurt,
+              zodat onze reactie je bereikt. Na verzending zie je een melding
+              op de pagina en ontvang je een bevestiging per e-mail. Lukt
+              versturen niet? Probeer het later nog eens of neem contact op via
+              de gegevens hiernaast.
+            </p>
+          </div>
+        </section>
+
         <section id="Content-FAQ" className="mx-auto flex w-full max-w-360 flex-col gap-4 px-4 pb-6 sm:gap-5 sm:px-6 sm:pb-8 md:px-8 md:pb-10 lg:px-10">
           <h2 className="text-[20px] font-extrabold lg:text-[22px]">Veelgestelde Vragen</h2>
 
@@ -95,6 +121,36 @@ export default function Contact() {
               </article>
             ))}
           </div>
+        </section>
+
+        <section className="mx-auto flex w-full max-w-360 flex-col gap-4 px-4 pb-8 sm:px-6 md:px-8 md:pb-10 lg:px-10">
+          <h2 className="text-[20px] font-extrabold lg:text-[22px]">
+            Waar kunnen we je mee helpen?
+          </h2>
+          <p className="max-w-4xl text-[15px] leading-6 text-white/75">
+            Voor een vraag over een bestelling kies je in het formulier
+            &quot;Vraag over bestelling&quot;. Zet in je bericht je naam en,
+            als je die bij de hand hebt, het bestelnummer. Deel geen
+            betaalgegevens of wachtwoorden. Heb je advies nodig over een
+            apparaat? Kies dan &quot;Vraag over product&quot; en noem de naam
+            van het product. Vertel ook waarvoor je het wilt gebruiken. Dan
+            kunnen we gerichter reageren. Je kunt ons bijvoorbeeld vragen over
+            de kenmerken die op de productpagina staan. Bekijk alvast ons{' '}
+            <Link className="text-[#a1a5ff] underline hover:text-white" href="/producten">
+              productaanbod
+            </Link>
+            .
+          </p>
+          <p className="max-w-4xl text-[15px] leading-6 text-white/75">
+            Ook met vragen over levering of retourneren kun je contact opnemen.
+            Bekijk eerst de antwoorden hierboven; daar vind je informatie over
+            levertijd en de retourtermijn. Is jouw vraag anders, kies dan
+            &quot;Overig&quot; en leg kort uit wat er aan de hand is. Je kunt
+            het formulier op elk moment versturen. We sturen een bevestiging
+            naar het e-mailadres dat je invult. Reageren we niet binnen 24 uur?
+            Neem dan tijdens onze openingstijden telefonisch contact met ons
+            op. We verkopen alleen online en hebben geen fysieke winkel.
+          </p>
         </section>
       </main>
 
