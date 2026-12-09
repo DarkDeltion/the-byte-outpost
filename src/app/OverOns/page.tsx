@@ -11,7 +11,7 @@ import { getPageMetadata } from '@/lib/seo'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = getPageMetadata({
-  title: 'Over ons',
+  title: 'Over ons en onze service',
   description:
     'Maak kennis met The Byte Outpost. Wij maken betrouwbare en functionele elektronica toegankelijk voor een eerlijke prijs.',
   path: '/over-ons',

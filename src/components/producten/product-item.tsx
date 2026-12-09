@@ -38,11 +38,12 @@ export default function ProductItem({
           src={image}
           alt={name}
           title={name}
-          fill
+          width={800}
+          height={800}
           loading={loading}
           fetchPriority={fetchPriority}
           sizes="(max-width: 639px) 100vw, (max-width: 767px) 50vw, (max-width: 1023px) 35vw, (max-width: 1439px) 20vw, 240px"
-          className="bg-white object-contain p-3"
+          className="h-full w-full bg-white object-contain p-3"
         />
       </div>
 

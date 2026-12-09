@@ -33,10 +33,11 @@ export default function CategoryItem({
           src={products_image}
           alt={products_name}
           title={products_name}
-          fill
+          width={800}
+          height={800}
           loading="eager"
           sizes="(max-width: 767px) 50vw, 25vw"
-          className="bg-white object-contain p-4"
+          className="h-full w-full bg-white object-contain p-4"
         />
       </div>
 

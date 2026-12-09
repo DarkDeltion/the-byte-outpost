@@ -93,10 +93,11 @@ export default function Home() {
               src="/images/home/electronics.webp"
               alt="Laptop op een bureau"
               title="Laptop op een bureau"
-              fill
+              width={1200}
+              height={680}
               priority
               sizes="(max-width: 767px) 100vw, 600px"
-              className="object-cover"
+              className="h-full w-full object-cover"
             />
           </div>
         </section>
