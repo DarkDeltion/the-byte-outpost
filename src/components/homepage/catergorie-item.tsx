@@ -32,6 +32,7 @@ export default function CategoryItem({
         <Image
           src={products_image}
           alt={`Voorbeeldproduct uit de categorie ${products_name}`}
+          title={`Voorbeeldproduct uit de categorie ${products_name}`}
           width={800}
           height={800}
           loading="eager"

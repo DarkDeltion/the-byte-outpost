@@ -92,6 +92,7 @@ export default function Home() {
             <Image
               src="/images/home/electronics.webp"
               alt="Laptop op een bureau"
+              title="Laptop op een bureau voor thuis, studie of werk"
               width={1200}
               height={680}
               priority

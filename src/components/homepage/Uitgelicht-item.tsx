@@ -34,6 +34,7 @@ export default function UitgelichtItem({
         <Image
           src={product_image}
           alt={`Productfoto van ${products_name}`}
+          title={`${products_name} - ${product_details}`}
           width={800}
           height={800}
           sizes="(max-width: 767px) 100vw, 25vw"
