@@ -31,8 +31,7 @@ export default function CategoryItem({
       >
         <Image
           src={products_image}
-          alt={products_name}
-          title={products_name}
+          alt={`Voorbeeldproduct uit de categorie ${products_name}`}
           width={800}
           height={800}
           loading="eager"
@@ -75,13 +74,13 @@ export default function CategoryItem({
       <Link
         href="/producten"
         className="
-        mt-auto text-[12px] font-bold text-[#a1a5ff] transition hover:text-white
+        mt-auto text-[12px] leading-5 font-bold text-[#a1a5ff] transition hover:text-white
         sm:text-[12px]
         md:text-[13px]
         lg:text-[13px]
         "
       >
-        Bekijk →
+        Bekijk assortiment: {products_name}
       </Link>
     </article>
   )

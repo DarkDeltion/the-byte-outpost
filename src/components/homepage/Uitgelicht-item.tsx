@@ -33,8 +33,7 @@ export default function UitgelichtItem({
       >
         <Image
           src={product_image}
-          alt={products_name}
-          title={products_name}
+          alt={`Productfoto van ${products_name}`}
           width={800}
           height={800}
           sizes="(max-width: 767px) 100vw, 25vw"
@@ -87,13 +86,13 @@ export default function UitgelichtItem({
       <Link
         href="/producten"
         className="
-        mt-auto flex w-full items-center justify-center bg-[#5e6ad2] px-4 py-3 text-[14px] font-bold text-white transition hover:bg-[#707dea]
+        mt-auto flex w-full items-center justify-center bg-[#5e6ad2] px-4 py-3 text-center text-[14px] leading-5 font-bold text-white transition hover:bg-[#707dea]
         sm:py-3
         md:py-3
         lg:py-3
         "
       >
-        Bekijk
+        Bekijk assortiment: {products_name}
       </Link>
     </article>
   )

@@ -36,8 +36,7 @@ export default function ProductItem({
       >
         <Image
           src={image}
-          alt={name}
-          title={name}
+          alt={`Productfoto van ${name}`}
           width={800}
           height={800}
           loading={loading}

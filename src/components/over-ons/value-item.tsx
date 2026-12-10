@@ -1,5 +1,3 @@
-import Image from 'next/image'
-
 type ValueItemProps = {
   title: string
   description: string
@@ -14,13 +12,10 @@ export default function ValueItem({ title, description, image }: ValueItemProps)
       lg:p-6
       "
     >
-      <Image
-        src={image}
-        alt={`${title} pictogram`}
-        title={title}
-        width={40}
-        height={40}
-        className="h-10 w-10 shrink-0 object-contain"
+      <span
+        aria-hidden="true"
+        style={{ backgroundImage: `url("${image}")` }}
+        className="h-10 w-10 shrink-0 bg-contain bg-center bg-no-repeat"
       />
 
       <h3 className="text-[18px] font-bold text-white">
