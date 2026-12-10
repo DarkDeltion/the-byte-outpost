@@ -91,19 +91,6 @@ export default function ProductItem({
         </p>
       </div>
 
-      <button
-        type="button"
-        disabled
-        aria-label={`${name} in winkelwagen`}
-        className="
-        mt-auto flex w-full items-center justify-center bg-[#5e6ad2] px-2 py-3 text-[14px] font-bold text-white
-        sm:py-3
-        md:py-3
-        lg:py-3
-        "
-      >
-        In Winkelwagen
-      </button>
     </article>
   )
 }

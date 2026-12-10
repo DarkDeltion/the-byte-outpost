@@ -7,9 +7,9 @@ import products from '../../data/products.json'
 import { getPageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = getPageMetadata({
-  title: 'Producten voor je winkelwagen',
+  title: 'Elektronica kopen',
   description:
-    'Bekijk telefoons, tablets, laptops en computers. Vergelijk prijs en eigenschappen en kies elektronica voor je winkelwagen.',
+    'Bekijk telefoons, tablets, laptops en computers. Vergelijk modellen en kies betrouwbare elektronica voor een eerlijke prijs.',
   path: '/producten',
 })
 
@@ -41,7 +41,7 @@ export default function Producten() {
             lg:text-[32px]
             "
           >
-            Producten voor je winkelwagen
+            Ons productaanbod
           </h1>
         </section>
 
@@ -123,7 +123,7 @@ export default function Producten() {
               op opslag bij het bewaren van foto&apos;s en bestanden, op
               werkgeheugen bij het gebruik van meerdere programma&apos;s en op
               schermformaat wanneer je veel leest of onderweg werkt. Zo vind je
-              gerichter elektronica die je aan je winkelwagen wilt toevoegen.
+              gerichter elektronica die past bij jouw situatie.
             </p>
           </div>
         </section>

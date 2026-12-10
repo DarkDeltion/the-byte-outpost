@@ -7,14 +7,12 @@ type NavbarProps = {
   activePage?: 'home' | 'producten' | 'over-ons' | 'contact'
   brandName?: string
   logoSrc?: string | null
-  cartIcon?: string
 }
 
 export default function Navbar({
   activePage = 'home',
   brandName = 'The Byte Outpost',
   logoSrc = '/images/brand/byte-outpost.webp',
-  cartIcon = '/images/icons/shopping-cart.webp',
 }: NavbarProps) {
   const [menuOpen, setMenuOpen] = useState(false)
 
@@ -44,17 +42,6 @@ export default function Navbar({
           <NavLink href="/contact" label="Contact" active={activePage === 'contact'} />
         </div>
 
-        <Link href="/winkelwagen" id="navbar-cart" className="hidden items-center gap-2 sm:hidden md:hidden lg:flex">
-          <span
-            aria-hidden="true"
-            style={{ backgroundImage: `url("${cartIcon}")` }}
-            className="h-[18px] w-[18px] shrink-0 bg-contain bg-center bg-no-repeat"
-          />
-          <span className="whitespace-nowrap text-[15px] font-medium text-white sm:text-[15px] md:text-[15px] lg:text-[15px]">
-            Winkelwagen (0)
-          </span>
-        </Link>
-
         <button
           type="button"
           aria-label={menuOpen ? 'Menu sluiten' : 'Menu openen'}
@@ -73,15 +60,6 @@ export default function Navbar({
             <MobileNavLink href="/producten" label="Producten" active={activePage === 'producten'} onClick={() => setMenuOpen(false)} />
             <MobileNavLink href="/over-ons" label="Over Ons" active={activePage === 'over-ons'} onClick={() => setMenuOpen(false)} />
             <MobileNavLink href="/contact" label="Contact" active={activePage === 'contact'} onClick={() => setMenuOpen(false)} />
-
-            <Link href="/winkelwagen" onClick={() => setMenuOpen(false)} className="flex items-center gap-2 py-3 text-[15px] font-medium text-white sm:py-3 md:py-4">
-              <span
-                aria-hidden="true"
-                style={{ backgroundImage: `url("${cartIcon}")` }}
-                className="h-[18px] w-[18px] shrink-0 bg-contain bg-center bg-no-repeat"
-              />
-              <span>Winkelwagen (0)</span>
-            </Link>
           </div>
       </div>
     </nav>
