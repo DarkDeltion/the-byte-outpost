@@ -7,7 +7,7 @@ import products from '../../data/products.json'
 import { getPageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = getPageMetadata({
-  title: 'Elektronica kopen',
+  title: 'Elektronica kopen voor een scherpe prijs',
   description:
     'Bekijk telefoons, tablets, laptops en computers. Vergelijk modellen en kies betrouwbare elektronica voor een eerlijke prijs.',
   path: '/producten',
@@ -41,7 +41,7 @@ export default function Producten() {
             lg:text-[32px]
             "
           >
-            Ons productaanbod
+            Elektronica kopen voor een scherpe prijs
           </h1>
         </section>
 
