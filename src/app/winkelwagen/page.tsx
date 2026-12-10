@@ -4,11 +4,15 @@ import Navbar from '../../components/navbar'
 import Footer from '../../components/footer'
 import { getPageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = getPageMetadata({
-  title: 'Winkelwagen',
-  description: 'Bekijk je winkelwagen bij The Byte Outpost.',
-  path: '/winkelwagen',
-})
+export const metadata: Metadata = {
+  ...getPageMetadata({
+    title: 'Winkelwagen',
+    description:
+      'Je winkelwagen is leeg. Bekijk telefoons, tablets, laptops en computers, vergelijk prijzen en productkenmerken en vind elektronica voor thuis, studie of werk.',
+    path: '/winkelwagen',
+  }),
+  robots: { index: false, follow: true },
+}
 
 export default function Winkelwagen() {
   return (
@@ -35,6 +39,27 @@ export default function Winkelwagen() {
           >
             Bekijk producten
           </Link>
+        </section>
+        <section className="mt-8 max-w-2xl space-y-3 text-[15px] leading-6 text-white/80">
+          <h2 className="text-[20px] font-bold text-white">
+            Bekijk ons aanbod
+          </h2>
+          <p>
+            Je vindt er telefoons, tablets, laptops en computers. Bij elk
+            product staan de prijs en de kenmerken. Gebruik de filters om te
+            zoeken op soort, merk of prijs. Zo vind je sneller wat je zoekt.
+          </p>
+          <p>
+            Heb je hulp nodig? Stuur ons een vraag via de{' '}
+            <Link
+              href="/contact"
+              className="text-[#a1a5ff] underline underline-offset-4 hover:text-white"
+            >
+              contactpagina
+            </Link>
+            . Bestel je voor meer dan 50 euro? Dan is de bezorging gratis. Op
+            elk product krijg je twee jaar garantie.
+          </p>
         </section>
       </main>
       <Footer />
